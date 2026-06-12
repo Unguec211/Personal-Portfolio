@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home">Portfolio</a>
+    <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <nav class="site-nav" aria-label="Primary navigation">
+      <a href="#about">About</a>
+      <a href="#work">Work</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-media">
+        <img id="profileImage" alt="Portfolio profile" />
+      </div>
+      <div class="hero-copy">
+        <p class="eyebrow">Creative developer</p>
+        <h1>Building polished digital experiences for the web.</h1>
+        <p class="intro">
+          I design and develop responsive websites that feel fast, clear, and memorable across every screen size.
+        </p>
+        <div class="hero-actions">
+          <a class="button primary" href="#work">View Work</a>
+          <a class="button secondary" href="#contact">Contact Me</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="section-heading">
+        <p class="eyebrow">About</p>
+        <h2>Clean design, thoughtful code, and details that hold up.</h2>
+      </div>
+      <p class="section-text">
+        I create portfolio sites, landing pages, and interactive interfaces with a focus on clarity, accessibility,
+        and responsive behavior. Every layout is shaped to help people understand the work quickly and take action.
+      </p>
+    </section>
+
+    <section class="section work-section" id="work">
+      <div class="section-heading">
+        <p class="eyebrow">Selected Work</p>
+        <h2>Projects</h2>
+      </div>
+      <div class="project-grid">
+        <article class="project-card">
+          <span>01</span>
+          <h3>Personal Brand Site</h3>
+          <p>A responsive identity-focused website with strong first-impression visuals and clear navigation.</p>
+        </article>
+        <article class="project-card">
+          <span>02</span>
+          <h3>Service Landing Page</h3>
+          <p>A conversion-focused page with focused content blocks, fast scanning, and mobile-first layout.</p>
+        </article>
+        <article class="project-card">
+          <span>03</span>
+          <h3>Interactive Dashboard</h3>
+          <p>A tidy interface for presenting metrics, summaries, and useful calls to action without clutter.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section skills-section" id="skills">
+      <div class="section-heading">
+        <p class="eyebrow">Skills</p>
+        <h2>Tools I use to ship strong work.</h2>
+      </div>
+      <div class="skills-list">
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>JavaScript</span>
+        <span>Responsive Design</span>
+        <span>UI Design</span>
+        <span>Accessibility</span>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div>
+        <p class="eyebrow">Contact</p>
+        <h2>Let’s build something sharp.</h2>
+      </div>
+      <a class="button primary" href="mailto:wadmahacdit@g.com">wadmahacdit@g.com</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year"></span> Portfolio. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
